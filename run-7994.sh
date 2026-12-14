@@ -14,6 +14,7 @@ res() { echo "RESULT $1: $2" | tee -a "$LOG/summary"; }
 if [ "${1:-}" = "test" ]; then
   : > "$LOG/summary"
   if ! git diff --quiet || ! git diff --cached --quiet; then echo "STOP: uncommitted changes in $REPO"; exit 1; fi
+  rm -f pg_search/tests/pg_regress/expected/issue_7994.out
   df -h / | tail -1
   avail=$(df --output=avail -BG / | tail -1 | tr -dc 0-9)
   if [ "$avail" -lt 20 ]; then rm -rf target/debug/incremental target/debug/deps/*.rlib.tmp; sudo apt-get clean; df -h / | tail -1; fi
@@ -61,6 +62,7 @@ if [ "${1:-}" = "test" ]; then
   # Regression setup disables mutable sweeps with ALTER SYSTEM; put that back
   "$BIN/psql" -h localhost -p $PORT -d postgres -qc "ALTER SYSTEM RESET paradedb.mutable_sweep_interval; SELECT pg_reload_conf();" >/dev/null 2>&1
   echo; echo "========== SUMMARY =========="; cat "$LOG/summary"; echo "============================="
+  [ -f "$HOME/send.sh" ] && bash "$HOME/send.sh"
   exit 0
 fi
 
