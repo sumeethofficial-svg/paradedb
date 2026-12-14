@@ -1,0 +1,8 @@
+RESULT pgvector: ok
+RESULT before_fix: bug reproduced
+RESULT fmt: ok
+RESULT after_fix: query runs, returns 1 / 1,2,3 / 1
+RESULT regress_issue_7994: ok
+RESULT regress_related: ok
+RESULT unit_preserved_ordering: ok
+RESULT clippy: ok

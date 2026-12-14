@@ -1,0 +1,179 @@
+[32m[1m       Using[0m[39m [37m[1mCliArgument("pg19")[0m[39m and `pg_config` from [36m/home/codespace/.pgrx/19.0/pgrx-install/bin/pg_config[39m
+[32m[1m    Stopping[0m[39m Postgres v19
+[32m[1m    Building[0m[39m extension with features [36mpg19[39m
+[32m[1m     Running[0m[39m command [36menv -u PGRX_PG_CONFIG_AS_ENV CARGO_PGRX_EXTVERSION="0.28.1" "/home/codespace/.rustup/toolchains/1.100.1-x86_64-unknown-linux-gnu/bin/cargo" "rustc" "--lib" "--manifest-path" "/workspaces/paradedb/pg_search/Cargo.toml" "--features" "pg19" "--no-default-features" "--message-format=json-render-diagnostics" "--" "-C" "link-arg=-Wl,--no-gc-sections"[39m
+warning: Cargo.toml: unused manifest key: workspace.dependencies.datafusion-distributed.ref
+warning: workspace (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.58s
+[32m[1m  Installing[0m[39m extension
+[32m[1m     Copying[0m[39m control file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search.control[39m
+[32m[1m     Copying[0m[39m shared library to [36m/home/codespace/.pgrx/19.0/pgrx-install/lib/postgresql/pg_search.so[39m
+[32m[1m  Discovered[0m[39m [36m[1m813[0m[39m SQL entities: [36m[1m14[0m[39m schemas ([36m[1m1[0m[39m unique), [36m[1m577[0m[39m functions, [36m[1m5[0m[39m types, [36m[1m2[0m[39m enums, [36m[1m210[0m[39m sqls, [36m[1m0[0m[39m ords, [36m[1m0[0m[39m hashes, [36m[1m5[0m[39m aggregates, [36m[1m0[0m[39m triggers
+[32m[1m     Writing[0m[39m SQL entities to /home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.28.0.sql
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.18.0--0.18.1.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.19.5--0.19.6.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.22.1--0.22.2.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.17.10--0.17.11.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.21.7--0.21.8.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.20.7--0.20.8.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.20.9--0.20.10.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.11--0.15.12.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.27.0--0.27.1.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.16.4--0.16.5.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.18.6--0.18.7.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.24--0.15.25.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.17.1--0.17.2.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.17--0.15.18.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.16.5--0.17.0.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.21.1--0.21.2.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.18.13--0.18.14.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.23.5--0.24.0.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.17.7--0.17.8.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.25.1--0.25.2.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.23.1--0.23.2.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.4--0.15.5.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.19.1--0.19.2.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.23.0--0.23.1.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.18.2--0.18.3.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.26.7--0.26.8.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.25.4--0.25.5.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.21.15--0.21.16.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.21.5--0.21.6.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.1--0.15.2.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.19--0.15.20.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.20.6--0.20.7.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.22.2--0.22.3.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.24.0--0.24.1.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.21.8--0.21.9.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.17.4--0.17.5.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.19.10--0.19.11.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.19.11--0.20.0.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.18.12--0.18.13.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.26.3--0.26.4.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.26.5--0.26.6.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.18.3--0.18.4.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.20.8--0.20.9.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.20.4--0.20.5.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.19.4--0.19.5.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.17.11--0.17.12.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.21.10--0.21.11.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.6--0.15.7.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.18.10--0.18.11.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.15--0.15.16.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.21.14--0.21.15.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.26--0.16.0.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.17.3--0.17.4.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.18.1--0.18.2.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.7--0.15.8.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.19.3--0.19.4.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.21.3--0.21.4.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.18.7--0.18.8.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.8--0.15.9.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.27.1--0.28.0.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.21.16--0.22.0.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.25--0.15.26.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.18.15--0.19.0.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.2--0.15.3.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.25.11--0.26.0.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.21.6--0.21.7.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.16.0--0.16.1.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.16.1--0.16.2.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.10--0.15.11.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.20.1--0.20.2.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.21.11--0.21.12.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.17.5--0.17.6.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.13--0.15.14.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.18--0.15.19.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.24.1--0.24.2.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.22.5--0.22.6.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.22.6--0.23.0.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.24.3--0.25.0.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.25.6--0.25.7.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.18.9--0.18.10.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.20.3--0.20.4.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.22.4--0.22.5.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.23--0.15.24.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.17.9--0.17.10.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.19.7--0.19.8.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.20.5--0.20.6.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.18.5--0.18.6.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.21.2--0.21.3.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.25.7--0.25.8.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.21.12--0.21.13.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.26.2--0.26.3.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.17.6--0.17.7.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.19.2--0.19.3.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.26.4--0.26.5.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.25.2--0.25.3.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.21.13--0.21.14.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.26.6--0.26.7.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.22.3--0.22.4.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.22--0.15.23.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.19.9--0.19.10.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.25.0--0.25.1.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.20.2--0.20.3.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.17.8--0.17.9.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.17.10--0.17.12.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.23.3--0.23.4.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.14--0.15.15.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.23.4--0.23.5.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.25.3--0.25.4.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.0--0.15.1.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.18.11--0.18.12.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.25.10--0.25.11.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.26.8--0.27.0.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.20.0--0.20.1.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.16.3--0.16.4.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.18.4--0.18.5.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.17.12--0.18.0.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.23.2--0.23.3.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.22.0--0.22.1.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.19.0--0.19.1.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.25.11--0.26.1.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.20.10--0.20.11.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.17.0--0.17.1.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.19.8--0.19.9.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.26.0--0.26.1.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.21--0.15.22.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.3--0.15.4.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.9--0.15.10.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.16--0.15.17.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.24.2--0.24.3.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.21.4--0.21.5.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.12--0.15.13.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.25.5--0.25.6.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.20--0.15.21.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.19.6--0.19.7.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.27.1--0.27.2.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.16.2--0.16.3.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.26.1--0.26.2.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.21.9--0.21.10.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.18.8--0.18.9.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.18.14--0.18.15.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.20.11--0.21.0.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.25.9--0.25.10.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.15.5--0.15.6.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.17.2--0.17.3.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.25.8--0.25.9.sql[39m
+[32m[1m     Copying[0m[39m extension schema upgrade file to [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.21.0--0.21.1.sql[39m
+[32m[1m  Assembling[0m[39m unreleased fragments for [36m0.28.0[39m -> [36m0.28.1[39m into [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.28.0--0.28.1.sql[39m
+[32m[1m   Installed[0m[39m base schema for [36m0.28.1[39m at [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search--0.28.1.sql[39m
+[32m[1m     Updated[0m[39m default_version = '[36m0.28.1[39m' in [36m/home/codespace/.pgrx/19.0/pgrx-install/share/postgresql/extension/pg_search.control[39m
+[32m[1m    Finished[0m[39m installing pg_search
+[32m[1m    Starting[0m[39m Postgres v19 on port [36m[1m28819[0m[39m
+[33m[1m     Forcing[0m[39m database [36mpg_search_regress[39m to be (re)created as `setup.sql` is newer than its expected output
+[32m[1m    Dropping[0m[39m database [36m[1mpg_search_regress[0m[39m
+[32m[1m    Creating[0m[39m database [36m[1mpg_search_regress[0m[39m
+
+--- beginning regression test run ---
+[92m[1mPASS[0m[39m setup 599ms
+[92m[1mPASS[0m[39m vector_search_pushdown 3381ms
+[92m[1mPASS[0m[39m vector_distinct_pushdown 1169ms
+[92m[1mPASS[0m[39m pdb_vector 4365ms
+[92m[1mPASS[0m[39m pdb_vector_pgvector 123ms
+[92m[1mPASS[0m[39m mpp_joinscan 4274ms
+[92m[1mPASS[0m[39m mpp_joinscan_mutable 1211ms
+[92m[1mPASS[0m[39m joinscan_sortby_score 1716ms
+[92m[1mPASS[0m[39m rank_join_literal_lookup 200ms
+[92m[1mPASS[0m[39m join_hash_dynamic_filters_sparse 5924ms
+passed=10 failed=0
