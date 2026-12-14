@@ -1,0 +1,6 @@
+RESULT pgvector: ok
+RESULT before_fix: bug reproduced
+RESULT fmt: ok
+RESULT after_fix: FAILED
+RESULT regress_issue_7994: ok
+RESULT regress_related: ok
